@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# Si el fitxer o la carpeta demanats existeixen de veritat (CSS, imatges...),
+# serveix'ls tal qual. Si no, passa'ls tots per index.php perque el Router
+# decideixi que fer-ne.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]

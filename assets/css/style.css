@@ -1,0 +1,71 @@
+/* Paleta de colors coherent amb la resta del modul (blau marí). */
+:root {
+    --color-primari: #0d2d52;
+    --color-primari-clar: #163f73;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f6f8;
+}
+
+/* Navbar amb el mateix to que la resta de projectes del modul. */
+.navbar-custom {
+    background-color: var(--color-primari);
+}
+
+.navbar-custom .navbar-brand {
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+/* Footer sempre a baix, encara que hi hagi poc contingut (sticky footer). */
+.footer-custom {
+    background-color: var(--color-primari);
+    color: #e7ecf3;
+    margin-top: auto;
+}
+
+/* Targeta de la pagina d'inici. */
+.card-home {
+    border: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-home:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.75rem 1.5rem rgba(13, 45, 82, 0.12) !important;
+}
+
+/* Icones de les 4 operacions a la pagina d'inici. */
+.feature-icon {
+    font-size: 1.75rem;
+    color: var(--color-primari);
+}
+
+/* Animacio suau per a totes les targetes i botons. */
+.card, .btn, .alert {
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+/* Estat buit (sense tasques). */
+.empty-state i {
+    opacity: 0.4;
+}
+
+/* Files de la taula amb una mica d'aire i una transicio suau en passar el ratoli. */
+.table > tbody > tr {
+    transition: background-color 0.15s ease;
+}
