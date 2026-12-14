@@ -73,4 +73,4 @@ amb CRUD complet sobre una taula `tasques` en MySQL.
 
 ## Video de demostracio
 
-(enllac aqui)
+https://youtu.be/U3Jcc7GXecI
